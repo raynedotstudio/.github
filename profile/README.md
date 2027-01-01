@@ -7,7 +7,7 @@
         </picture>
     </a>
     <br/><br/>
-    <p><b>Native apps for media, desktops and getting around.</b><br/>Made with love in Glasgow, Scotland.</p>
+    <p><b>Native apps for Windows, Mac, iPhone and Android.</b><br/>Made with love in Glasgow, Scotland.</p>
     <p>
         <a href="https://rayne.studio">Website</a> ·
         <a href="https://rayne.studio/rise/">Rise Player</a> ·
@@ -36,10 +36,12 @@
 
 | Project | What it is | Platforms | Status |
 | :-- | :-- | :-- | :-- |
-| [**nawa**](https://github.com/raynedotstudio/nawa) | Not another wallpaper app. Wallpapers from all over the web, right on your desktop. | Windows | Build from source |
+| [**Rise Player for Mac**](https://github.com/raynedotstudio/rise-player-swift) | The same player, made just for macOS. Experimental. | macOS | [Build from source](https://github.com/raynedotstudio/rise-player-swift/blob/HEAD/docs/BUILD.md) |
+| [**nawa**](https://github.com/raynedotstudio/nawa) | Not another wallpaper app. Wallpapers from all over the web, right on your desktop. | Windows | [Build from source](https://github.com/raynedotstudio/nawa#building-from-source) |
+| [**Dusk**](https://github.com/raynedotstudio/dusk) | An unofficial client for a popular LGBTQ+ dating app, with native UI on every platform. | iOS, iPadOS, macOS, Android | Not released yet |
+| [**Duct Tape**](https://rayne.studio/duct-tape/) | An unofficial client for another service, built from the same core as Dusk. | iOS, iPadOS, macOS, Android | Not released yet |
 | [**RiseQ**](https://github.com/raynedotstudio/rise-q-windows) | An equaliser that goes with Rise Player. | Windows | Not released yet |
 | [**ScotMove**](https://github.com/raynedotstudio/ScotMove) | Plan journeys by public transport across the UK. | Mobile | Not released yet |
-| [**dusk**](https://github.com/raynedotstudio/dusk) | An unofficial client for a popular LGBTQ+ dating app, with native UI on every platform. | Android, iOS, macOS | Not released yet |
 
 ## Get involved
 
