@@ -20,7 +20,7 @@
 <div align="center">
     <img src="https://raw.githubusercontent.com/raynedotstudio/github-resources/main/branding/rise/icon_player_windows.png" alt="Rise Player icon" width="96" />
     <h2>Rise Player</h2>
-    <p>A modern music and video player for Windows, built with WinUI and powered by mpv.<br/>Now in beta.</p>
+    <p>A modern music and video player for Windows, built with WinUI and powered by mpv.<br/>Now in preview.</p>
     <p>
         <a href="https://github.com/raynedotstudio/rise-player-windows/releases"><b>Download</b></a> ·
         <a href="https://github.com/raynedotstudio/rise-player-windows">Source</a> ·
@@ -28,7 +28,24 @@
         <a href="https://rayne.studio/rise/news/">News</a>
     </p>
     <a href="https://github.com/raynedotstudio/rise-player-windows">
-        <img src="https://raw.githubusercontent.com/raynedotstudio/github-resources/main/branding/rise/screenshot_banner_beta2.png" alt="Rise Player showing artist pages, the album library and song properties" width="864" />
+        <img src="https://raw.githubusercontent.com/raynedotstudio/github-resources/main/branding/rise/screenshot_banner_27.1_windows.png" alt="Rise Player showing an album, a music library and Cover Flow" width="864" />
+    </a>
+</div>
+
+<br/>
+
+<div align="center">
+    <img src="https://raw.githubusercontent.com/raynedotstudio/github-resources/main/branding/rise/icons/app/release/macos.png" alt="Rise Player for Mac icon" width="96" />
+    <h2>Rise Player for Mac</h2>
+    <p>The same player, made just for macOS.<br/>Experimental.</p>
+    <p>
+        <a href="https://github.com/raynedotstudio/rise-player-swift/releases"><b>Download</b></a> ·
+        <a href="https://github.com/raynedotstudio/rise-player-swift">Source</a> ·
+        <a href="https://rayne.studio/rise/docs/">Docs</a> ·
+        <a href="https://rayne.studio/rise/news/">News</a>
+    </p>
+    <a href="https://github.com/raynedotstudio/rise-player-swift">
+        <img src="https://raw.githubusercontent.com/raynedotstudio/github-resources/main/branding/rise/screenshot_banner_27.1_macos.png" alt="Rise Player for Mac showing an album, a music library and Cover Flow" width="864" />
     </a>
 </div>
 
@@ -36,7 +53,6 @@
 
 | Project | What it is | Platforms | Status |
 | :-- | :-- | :-- | :-- |
-| [**Rise Player for Mac**](https://github.com/raynedotstudio/rise-player-swift) | The same player, made just for macOS. Experimental. | macOS | [Build from source](https://github.com/raynedotstudio/rise-player-swift/blob/HEAD/docs/BUILD.md) |
 | [**nawa**](https://github.com/raynedotstudio/nawa) | Not another wallpaper app. Wallpapers from all over the web, right on your desktop. | Windows | [Build from source](https://github.com/raynedotstudio/nawa#building-from-source) |
 | [**Dusk**](https://github.com/raynedotstudio/dusk) | An unofficial client for a popular LGBTQ+ dating app, with native UI on every platform. | iOS, iPadOS, macOS, Android | Not released yet |
 | [**Duct Tape**](https://rayne.studio/duct-tape/) | An unofficial client for another service, built from the same core as Dusk. | iOS, iPadOS, macOS, Android | Not released yet |
